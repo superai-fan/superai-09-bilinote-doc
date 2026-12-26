@@ -1,0 +1,32 @@
+{
+  "id": "superai-09",
+  "slug": "bilinote-doc",
+  "name_en": "SuperAI BiliNote Distiller",
+  "name_zh": "SuperAI 爆文转化器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "writing",
+    "video",
+    "notes",
+    "ecommerce",
+    "matrix",
+    "content-repurpose",
+    "爆文",
+    "视频转图文",
+    "电商种草"
+  ],
+  "summary_en": "Extracts timestamped transcripts, visual keyframes, and structured articles from long videos for multi-channel repurposing.",
+  "summary_zh": "自动提取长视频字幕、关键画面与核心结构，一键改写为图文笔记与种草长文。",
+  "homepage": "https://superai.fan/plugins/bilinote-doc",
+  "zero_trust_verified": true,
+  "repository": "https://github.com/superai-fan/superai-09-bilinote-doc"
+}
